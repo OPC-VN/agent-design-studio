@@ -89,7 +89,7 @@ and a file for every step.
   a coffee brand's packaging, a clinic's paperwork, a festival's posters. Point the
   agent at them.
 - **A finished run of this process** — [`docs/example/`](docs/example/), published at
-  [ducnguyen.vn/agent-design-studio/example](https://ducnguyen.vn/agent-design-studio/example/).
+  [opc-os.one/sites/plugins/agent-design-studio/example](https://opc-os.one/sites/plugins/agent-design-studio/example/).
   Useful in a different way from a gallery: it shows what a brief, a direction decision and
   a review report actually look like when written well, so you can see the shape of a good
   answer before you write your own.

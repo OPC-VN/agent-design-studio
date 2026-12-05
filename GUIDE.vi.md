@@ -87,7 +87,7 @@ có trang tình trạng viết cho người không đọc code, và một file c
   bao bì của hãng cà phê, giấy tờ của phòng khám, poster của lễ hội. Chỉ cho agent xem.
 - **Một lần chạy hoàn chỉnh của chính quy trình này** — [`docs/example/`](docs/example/),
   công bố tại
-  [ducnguyen.vn/agent-design-studio/example](https://ducnguyen.vn/agent-design-studio/example/).
+  [opc-os.one/sites/plugins/agent-design-studio/example](https://opc-os.one/sites/plugins/agent-design-studio/example/).
   Hữu ích theo kiểu khác với gallery: nó cho thấy một bản brief, một quyết định chọn hướng
   và một báo cáo rà soát khi viết tử tế thì trông ra sao — để bạn hình dung được dáng của
   một câu trả lời tốt trước khi tự viết.
