@@ -344,6 +344,8 @@ h2{font-size:clamp(26px,3.6vw,46px);line-height:1.05;max-width:21ch}
 .step.gate .stepart b{color:var(--ink-900)}
 .gtag{display:inline-block;margin-left:12px;vertical-align:2px;font:600 12px/1 var(--mono);
   letter-spacing:.1em;background:var(--mark-deep);color:#fff;padding:5px 8px;border-radius:2px}
+/* phone: keep the glow and the gate tag inside the viewport (no sideways scroll) */
+@media (max-width:640px){.stagelight{left:0;right:0}.gtag{display:block;width:max-content;max-width:100%;margin:8px 0 0}}
 
 /* ================= motion rigs ================= */
 .rm-note{display:none;margin-top:var(--s3);padding:14px 18px;border-left:3px solid var(--mark);
