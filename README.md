@@ -258,7 +258,7 @@ missing, a rule that motion must never gate content availability, and three clar
 Being the first user is the cheapest review there is.
 
 **The whole run is published**, including the version a person turned down:
-[**browse it**](https://ducnguyen.vn/agent-design-studio/example/), or read the files in
+[**browse it**](https://opc-os.one/sites/plugins/agent-design-studio/example/), or read the files in
 [`docs/example/`](docs/example/). The brief, the wireframe, three directions that still
 run in a browser, the design system, the motion spec with its refusals, and three review
 reports — one of which passed a page that was rejected an hour later. Every change made
@@ -379,7 +379,7 @@ Thank you to their authors.
 
 **Nguyễn Quang Đức** (Tobi) — founder and CEO of KPIM and co-founder of COMPA Class; Data/AI practitioner and instructor in Vietnam.
 
-Website: https://ducnguyen.vn · GitHub: [@ducnguyen221](https://github.com/ducnguyen221) · Contact: ducnguyen.ams@gmail.com
+Website: https://opc-os.one/ · GitHub: [OPC-VN](https://github.com/OPC-VN) · Contact: ducnguyen.ams@gmail.com
 
 ## License
 
