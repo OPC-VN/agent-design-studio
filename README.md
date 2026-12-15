@@ -13,6 +13,13 @@ traceable artifacts; the UI process keeps its two human decision gates.
 🔗 **[opc-vn.github.io/agent-design-studio](https://opc-vn.github.io/agent-design-studio)** ·
 🇻🇳 **[Tiếng Việt](README.vi.md)**
 
+## Get started in the OpcOS ecosystem
+
+- **Integrated in OpcOS:** Follow OpcOS workspace rules; the working station resolves automatically via `OPCOS_WORKSPACES` and `workspace.station.json` (`ws-resolve`), keeping all working data outside the repository.
+- **Standalone (without OpcOS):** Ignore OpcOS integration and follow [GUIDE.md](GUIDE.md); runtime dependencies and station outputs stay self-contained under your own local station folder.
+
+[User guide](GUIDE.md) · [Ecosystem role](ECOSYSTEM.md) · [Explore OpcOS](https://opc-os.one/)
+
 ---
 
 ## Why this exists
@@ -258,7 +265,7 @@ missing, a rule that motion must never gate content availability, and three clar
 Being the first user is the cheapest review there is.
 
 **The whole run is published**, including the version a person turned down:
-[**browse it**](https://ducnguyen.vn/agent-design-studio/example/), or read the files in
+[**browse it**](https://opc-os.one/sites/plugins/agent-design-studio/example/), or read the files in
 [`docs/example/`](docs/example/). The brief, the wireframe, three directions that still
 run in a browser, the design system, the motion spec with its refusals, and three review
 reports — one of which passed a page that was rejected an hour later. Every change made
@@ -379,7 +386,7 @@ Thank you to their authors.
 
 **Nguyễn Quang Đức** (Tobi) — founder and CEO of KPIM and co-founder of COMPA Class; Data/AI practitioner and instructor in Vietnam.
 
-Website: https://ducnguyen.vn · GitHub: [@ducnguyen221](https://github.com/ducnguyen221) · Contact: ducnguyen.ams@gmail.com
+Website: https://opc-os.one/ · GitHub: [OPC-VN](https://github.com/OPC-VN) · Contact: ducnguyen.ams@gmail.com
 
 ## License
 
