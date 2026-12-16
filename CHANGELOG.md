@@ -6,6 +6,10 @@ All notable changes to this pack. Newest first.
 
 - ECOSYSTEM and README: point to the merged skill-standards workshop (opcos-core) and the OPC-VN Pages URL.
 
+## 1.6.0 — 2026-12-16
+
+- SPR-212 applies Station Contract v2. Two skills resolve the token, specification and export directories through `scripts/station_resolve.py` when working with the studio station. Added station tests for integrated and standalone modes.
+
 ## 1.5.0 — 2026-10-26
 
 - Third-party notices (sprint P3, TK7): `NOTICE` and `LICENSES/` record four upstream works that contributed ideas or short passages, with owner, license, revision, derivation level and keep/drop decision. No third-party file is redistributed.

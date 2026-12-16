@@ -15,6 +15,7 @@ npm-debug.log*
 # Scratch / local working files — never commit these
 .tmp/
 /.worktrees/
+/workspaces/
 tmp/
 *.local.*
 

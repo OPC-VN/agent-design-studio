@@ -224,7 +224,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.self_test:
         import unittest
-        suite = unittest.defaultTestLoader.discover(str(Path(__file__).parent), pattern='test_design_system.py')
+        suite = unittest.defaultTestLoader.discover(str(Path(__file__).parent), pattern='test_*.py')
         return 0 if unittest.TextTestRunner().run(suite).wasSuccessful() else 1
     if args.format_version != str(v3.FORMAT_VERSION):
         print('input_error: unsupported --format-version', file=sys.stderr)

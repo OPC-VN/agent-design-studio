@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "repo_key": "agent-design-studio",
+  "station_env": "WS_AGENT_DESIGN_STUDIO",
+  "area_id": "design_workspace",
+  "station_kind": "studio",
+  "slots": {
+    "brand_tokens": "tokens",
+    "specs": "specs",
+    "exports": "exports",
+    "state": ".station"
+  },
+  "standalone_scaffold": ["tokens", "specs", "exports", ".station"]
+}
