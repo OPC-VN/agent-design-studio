@@ -145,10 +145,23 @@ URL, observation, fit and trade-off before the existing Step 4 direction gate. A
 homepage is not an observed sample. The shortlist informs the three rendered directions;
 the user still chooses at that gate. Catalog links grant no code or asset rights.
 
-UI run artifacts live in `<project>/design/<YYYY-MM-DD>-<slug>/`. A reusable Design
-System lives at the product's declared canonical location, normally
-`<project>/design-system/` for a new product. The run holds proposals and pointers;
-it never silently replaces the canonical source.
+For a project run, use `<project>/design/<YYYY-MM-DD>-<slug>/` for its artifacts and
+the product's declared canonical location for the reusable Design System (normally
+`<project>/design-system/` for a new product). Keep any destination the user supplies.
+
+For a run in the studio station, resolve `specs` before writing the run folder and
+`exports` before writing deliverables requested in the station. `<plugin>` is the
+folder containing `scripts/`, two folders above this file. Use the returned paths as
+the parent directories for the run and its exports.
+
+```text
+python "<plugin>/scripts/station_resolve.py" slot specs --ensure
+python "<plugin>/scripts/station_resolve.py" slot exports --ensure
+```
+
+Omit `--ensure` when reading. If the resolver fails, surface its error before
+writing to the station. Hand station-hosted Design System packages to `design-system`
+for `brand_tokens` resolution. The run holds proposals and pointers to canonical sources.
 
 ## Questions mid-pipeline — where the rule lives
 

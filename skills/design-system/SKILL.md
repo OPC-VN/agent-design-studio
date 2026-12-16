@@ -5,7 +5,7 @@ description: "Use when asked to audit, check or review a design-system folder (t
 
 # Design System
 
-One folder, `design-system/`, that Claude Design imports (format v3) and any agent can read: `tokens.json` is the data root, `DESIGN.md` the file agents open first, `viewer.html` a generated offline page. A run yields a draft, an as-is system, a report or a delta; canonical files change only after promotion (owner confirms, reviewer checks).
+Claude Design imports one v3 folder, `design-system/`. Agents open `DESIGN.md` first, `tokens.json` holds the data, and `viewer.html` works offline. A run yields a draft, an as-is system, a report or a delta. Canonical files change only after owner approval and reviewer checks.
 
 ## Choose a mode
 
@@ -24,16 +24,17 @@ Touching `tokens.json`: read [token-contract.md](references/token-contract.md) f
 In this order: `mode`, `baseline/scope/output`, `owner/status`, `canonical map`, `inventory/trace`, `drift/decisions`, `evidence/coverage/unknown`, `adapters`, `next step`.
 
 - Status is `draft`, `pending` or `as-is`, never `approved`; only the owner approves. An unnamed owner is `unknown`.
-- No output folder given: hand the proposal over in chat and report `output: not-written`, since a guessed place can overwrite a canonical file.
+- Without a chosen destination, return the proposal in chat with `output: not-written` since a guessed place can overwrite a canonical file.
+- `python "<plugin>/scripts/station_resolve.py" slot <slot>` (`brand_tokens` packages, `exports` derivatives, `--ensure` to write). Use path or flag error.
 - Label values `declared` (read in a file), `computed` (measured), `inferred` or `unverified`. Coverage needs a denominator inside the scope you read ("14 of 40 components"); a sample says nothing about the rest.
 - Report `adapters: written`, `adapters: skipped` or `adapters: not-requested`.
 - Ask only when the next step cannot be undone, changes the scope or needs input only the user has.
 
 ## create
 
-1. Ask which sources the user chose, whether each may be used, and where the folder goes.
+1. Confirm the chosen sources, usage rights and destination. Keep any user-supplied path.
 2. Copy `templates/brand-v3/` (start at [design-system.json](templates/brand-v3/design-system.json)) to the target as `design-system/` and replace every placeholder name, value and usage. The copy is profile `minimal`.
-3. No brand source: stay on `minimal` (one theme, one-paragraph README, only `Cover`) and say it is a starter, since an invented brand would read as a decision. With brand sources, or before the first component, set `profile` to `full` in `canonical-map.json` and give the README its three headings.
+3. Without brand sources, label the `minimal` package a starter (one theme, one-paragraph README, only `Cover`), since an invented brand would read as a decision. With sources or before the first component, set `profile` to `full` in `canonical-map.json` and use the three README headings.
 4. `<plugin>` is the folder that holds `scripts/`, two folders above this file; pass `<dir>` as an absolute path. Generate, then check:
 
 ```
@@ -89,4 +90,4 @@ Python 3.12+, no install, no network; `<plugin>` as in `create`.
 python <plugin>/scripts/verify-design-system.py
 ```
 
-Alone it checks this skill's own files; with `--package <dir>`, a package (`--profile full|minimal` overrides the map). The build line takes `--check`: it writes nothing and exits 1 when a generated file is stale. Errors print as `<code>: <path>[: detail]` and exit 1. A PASS is structural only: live render, browser display and real import stay unchecked.
+The verifier checks the skill or `--package <dir>` (`--profile full|minimal` overrides the map). The build's `--check` is read-only and exits 1 for stale files. Errors print as `<code>: <path>[: detail]` and exit 1. PASS covers structure only. Live render, browser display and real import stay unchecked.

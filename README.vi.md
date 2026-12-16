@@ -16,8 +16,8 @@ sản phẩm sở hữu, dưới dạng một thư mục file import được v�
 
 ## Bắt đầu trong hệ OpcOS
 
-- **Khi cài tích hợp trong OpcOS:** Đọc và tuân thủ quy tắc OpcOS; thư mục trạm phân giải tự động qua `OPCOS_WORKSPACES` và `workspace.station.json` (`ws-resolve`), tách hẳn dữ liệu khỏi mã nguồn.
-- **Khi cài riêng lẻ (không có OpcOS):** Bỏ qua phần OpcOS, chỉ đọc và làm theo [GUIDE.vi.md](GUIDE.vi.md) cùng cấu trúc trạm độc lập của chính repo này.
+- **Khi cài tích hợp trong OpcOS:** Dùng `python scripts/station_resolve.py slot <slot>` để tìm thư mục dữ liệu của trạm. Lệnh đọc bản đồ OpcOS và tệp khai trạm `workspace.station.json` của repo.
+- **Khi cài riêng lẻ (không có OpcOS):** Cùng lệnh đó dùng thư mục `workspaces/` trong bản checkout hoặc đường dẫn tuyệt đối bạn đặt qua `WS_AGENT_DESIGN_STUDIO`. Xem lệnh và cách chọn nơi lưu trong [GUIDE.vi.md](GUIDE.vi.md).
 
 [Hướng dẫn chi tiết](GUIDE.vi.md) · [Vai trò hệ sinh thái](ECOSYSTEM.md) · [Tìm hiểu OpcOS](https://opc-os.one/)
 

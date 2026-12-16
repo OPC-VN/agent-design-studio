@@ -4,6 +4,12 @@ Quy trình chỉ tốt ngang đầu vào bạn đưa. Trang này chỉ rõ cần
 và chuyện gì xảy ra ở hai điểm bạn ra quyết định.
 🇬🇧 [English](GUIDE.md)
 
+## Nơi lưu dữ liệu của trạm
+
+Khi chọn lưu vào trạm studio, chạy `scripts/station_resolve.py` từ gốc plugin để lấy đường dẫn. Ví dụ `python scripts/station_resolve.py slot specs --ensure`. Dùng `brand_tokens` cho gói hệ thống thiết kế, `specs` cho hồ sơ lần thiết kế, `exports` cho tệp xuất và `state` cho dữ liệu trạng thái trạm. Bỏ `--ensure` khi chỉ đọc thư mục có sẵn.
+
+Bản cài tích hợp dùng bản đồ OpcOS. Bản checkout cài riêng dùng `workspaces/` cục bộ. Đặt `WS_AGENT_DESIGN_STUDIO` thành đường dẫn tuyệt đối để chọn trạm khác hoặc chỉ định trạm cho bản cài riêng trong bộ nhớ đệm plugin. Công việc trong dự án vẫn theo cấu trúc dự án hoặc đích bạn chỉ định.
+
 ## Sáu đầu vào quyết định chất lượng
 
 Đủ sáu thứ này, agent chạy trọn quy trình mượt mà. Thiếu thì nó sẽ dừng lại hỏi —

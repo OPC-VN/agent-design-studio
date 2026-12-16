@@ -4,6 +4,12 @@ The process is only as good as what you feed it. This page shows exactly what to
 what to hand over, and what happens at the two moments where you decide.
 🇻🇳 [Tiếng Việt](GUIDE.vi.md)
 
+## Where station work goes
+
+Use the paths returned by `scripts/station_resolve.py` for work you choose to store in the studio station. Run from the plugin root, for example `python scripts/station_resolve.py slot specs --ensure`. Use `brand_tokens` for Design System packages, `specs` for design runs, `exports` for exported files, and `state` for station bookkeeping. Omit `--ensure` when reading existing folders.
+
+An integrated installation uses the OpcOS workspace map. A standalone checkout uses its local `workspaces/`. Set `WS_AGENT_DESIGN_STUDIO` to an absolute path to select a different station or to give a standalone cached installation a station. Project work uses the project's own layout or the destination you specify.
+
 ## The six inputs that matter
 
 Give these six things and the agent can run the whole process well. Miss them and it

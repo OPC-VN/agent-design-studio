@@ -15,8 +15,8 @@ traceable artifacts; the UI process keeps its two human decision gates.
 
 ## Get started in the OpcOS ecosystem
 
-- **Integrated in OpcOS:** Follow OpcOS workspace rules; the working station resolves automatically via `OPCOS_WORKSPACES` and `workspace.station.json` (`ws-resolve`), keeping all working data outside the repository.
-- **Standalone (without OpcOS):** Ignore OpcOS integration and follow [GUIDE.md](GUIDE.md); runtime dependencies and station outputs stay self-contained under your own local station folder.
+- **Integrated in OpcOS:** Use `python scripts/station_resolve.py slot <slot>` to find the station's working folders. The resolver uses the OpcOS workspace map and this repository's `workspace.station.json`.
+- **Standalone (without OpcOS):** The same resolver uses the checkout's `workspaces/` folder, or the absolute path you set in `WS_AGENT_DESIGN_STUDIO`. See [GUIDE.md](GUIDE.md) for station commands and project destinations.
 
 [User guide](GUIDE.md) · [Ecosystem role](ECOSYSTEM.md) · [Explore OpcOS](https://opc-os.one/)
 
