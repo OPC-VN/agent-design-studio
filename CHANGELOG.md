@@ -6,6 +6,10 @@ All notable changes to this pack. Newest first.
 
 - ECOSYSTEM and README: point to the merged skill-standards workshop (opcos-core) and the OPC-VN Pages URL.
 
+## 1.6.1 — 2026-12-21
+
+- Đồng bộ khuôn `scripts/station_resolve.py` từ create-repo (OpcOS SPR-232): `--help` không vỡ khi console không UTF-8; `studio.local.json#station` nhận đường tương đối (giải theo gốc repo) và `~`; API trong tiến trình có `ignore_station_env`.
+
 ## 1.6.0 — 2026-12-16
 
 - SPR-212 applies Station Contract v2. Two skills resolve the token, specification and export directories through `scripts/station_resolve.py` when working with the studio station. Added station tests for integrated and standalone modes.
