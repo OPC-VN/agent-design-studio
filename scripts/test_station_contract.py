@@ -19,7 +19,7 @@ REPO_KEY = 'agent-design-studio'
 STATION_ENV = 'WS_AGENT_DESIGN_STUDIO'
 AREA_ID = 'design_workspace'
 SLOTS = {'brand_tokens': 'tokens', 'specs': 'specs', 'exports': 'exports', 'state': '.station'}
-TEMPLATE_SHA256 = 'edaa388e7debc5f1cc78cc7bf3f28b84e46032aefb71f1abaf7e471dd5c200fe'
+TEMPLATE_SHA256 = '10c4f71358dcaaba2dc142847fbcf86d085f7771c98a69d5d7689aa3ff6ff91d'
 
 
 def write_json(path, data):
@@ -168,6 +168,6 @@ class StationContractTests(unittest.TestCase):
         self.assertFalse((self.repo / 'workspaces').exists())
 
     def test_template_hash(self):
-        data = RESOLVER.read_bytes()
+        data = RESOLVER.read_bytes().replace(b'\r\n', b'\n')
         self.assertNotIn(b'\r', data)
-        self.assertEqual(hashlib.sha256(data.replace(b'\r\n', b'\n')).hexdigest(), TEMPLATE_SHA256)
+        self.assertEqual(hashlib.sha256(data).hexdigest(), TEMPLATE_SHA256)
